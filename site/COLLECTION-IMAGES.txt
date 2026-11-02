@@ -1,0 +1,1 @@
+Homepage collection card images\n\nimages/collections/veg-pickles.jpg\nimages/collections/non-veg-pickles.jpg\nimages/collections/podis.jpg\nimages/collections/sweets.jpg\nimages/collections/snacks.jpg\nimages/collections/vadiyalu.jpg\n\nAll six image files are included. CSS uses explicit selectors so the alternating card background styles do not hide the photos.\n

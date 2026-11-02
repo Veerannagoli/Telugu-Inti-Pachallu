@@ -1,0 +1,1327 @@
+[
+  {
+    "name": "Avakaya",
+    "category": "veg",
+    "price": 169,
+    "image": "images/avakaya.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Gongura Pickle",
+    "category": "veg",
+    "price": 169,
+    "image": "images/gongura-pickle.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Magaya",
+    "category": "veg",
+    "price": 169,
+    "image": "images/magaya.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Tomato Pickle",
+    "category": "veg",
+    "price": 169,
+    "image": "images/tomato-pickle.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Lemon Pickle",
+    "category": "veg",
+    "price": 169,
+    "image": "images/lemon-pickle.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Usirikaya (Amla)",
+    "category": "veg",
+    "price": 169,
+    "image": "images/usirikaya-amla.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Bellam Avakaya",
+    "category": "veg",
+    "price": 169,
+    "image": "images/bellam-avakaya.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Red Chilli Pickle",
+    "category": "veg",
+    "price": 169,
+    "image": "images/red-chilli-pickle.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Dosakaya Avakaya",
+    "category": "veg",
+    "price": 169,
+    "image": "images/dosakaya-avakaya.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Dondakaya Avakaya",
+    "category": "veg",
+    "price": 169,
+    "image": "images/dondakaya-avakaya.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Vankaya Avakaya",
+    "category": "veg",
+    "price": 169,
+    "image": "images/vankaya-avakaya.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Kakarakaya Pickle",
+    "category": "veg",
+    "price": 169,
+    "image": "images/kakarakaya-pickle.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Pudina Pickle",
+    "category": "veg",
+    "price": 169,
+    "image": "images/pudina-pickle.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Allam Pachadi",
+    "category": "veg",
+    "price": 169,
+    "image": "images/allam-pachadi.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Vellulli Pickle",
+    "category": "veg",
+    "price": 169,
+    "image": "images/vellulli-pickle.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Kothimeera Pickle",
+    "category": "veg",
+    "price": 169,
+    "image": "images/kothimeera-pickle.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Pachi Mirapakaya Pickle",
+    "category": "veg",
+    "price": 169,
+    "image": "images/pachi-mirapakaya-pickle.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Chintakaya Pickle",
+    "category": "veg",
+    "price": 169,
+    "image": "images/chintakaya-pickle.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Mulakkada Pickle",
+    "category": "veg",
+    "price": 169,
+    "image": "images/mulakkada-pickle.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Cauliflower Pickle",
+    "category": "veg",
+    "price": 169,
+    "image": "images/cauliflower-pickle.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Cabbage Pickle",
+    "category": "veg",
+    "price": 169,
+    "image": "images/cabbage-pickle.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 679,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Chicken Pickle",
+    "category": "nonveg",
+    "price": 299,
+    "image": "images/chicken-pickle.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 299,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 599,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 1149,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Mutton Pickle",
+    "category": "nonveg",
+    "price": 499,
+    "image": "images/mutton-pickle.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 499,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 979,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 1849,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Prawns Pickle",
+    "category": "nonveg",
+    "price": 499,
+    "image": "images/prawns-pickle.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 499,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 929,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 1769,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Fish Pickle",
+    "category": "nonveg",
+    "price": 299,
+    "image": "images/fish-pickle.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 299,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 599,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 1099,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Nattu Kodi Pickle",
+    "category": "nonveg",
+    "price": 879,
+    "image": "images/nattu-kodi-pickle.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "500 g",
+        "price": 879,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 1699,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Korameenu Fish Pickle",
+    "category": "nonveg",
+    "price": 499,
+    "image": "images/korameenu-fish-pickle.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 499,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 999,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 1799,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Kandi Podi",
+    "category": "podi",
+    "price": 199,
+    "image": "images/kandi-podi.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 199,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 379,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 719,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Karam Podi",
+    "category": "podi",
+    "price": 199,
+    "image": "images/karam-podi.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 199,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 379,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 719,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Nuvvula Podi",
+    "category": "podi",
+    "price": 199,
+    "image": "images/nuvvula-podi.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 199,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 379,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 719,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Idli Podi",
+    "category": "podi",
+    "price": 199,
+    "image": "images/idli-podi.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 199,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 379,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 719,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Kakarakaya Podi",
+    "category": "podi",
+    "price": 199,
+    "image": "images/kakarakaya-podi.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 199,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 379,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 719,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Palli Podi",
+    "category": "podi",
+    "price": 229,
+    "image": "images/palli-podi.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 229,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 409,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 749,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Kothimeera Podi",
+    "category": "podi",
+    "price": 199,
+    "image": "images/kothimeera-podi.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 199,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 379,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 719,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Chicken Karapodi",
+    "category": "podi",
+    "price": 279,
+    "image": "images/chicken-karapodi.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 279,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 579,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 1079,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Sambar Podi",
+    "category": "podi",
+    "price": 199,
+    "image": "images/sambar-podi.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 199,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 379,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 719,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Munagaku Podi",
+    "category": "podi",
+    "price": 199,
+    "image": "images/munagaku-podi.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 199,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 379,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 719,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Karivepaku Podi",
+    "category": "podi",
+    "price": 199,
+    "image": "images/karivepaku-podi.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 199,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 379,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 719,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Pootharekulu",
+    "category": "sweet",
+    "price": 389,
+    "image": "images/pootharekulu.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "1 box",
+        "price": 389,
+        "key": "1-box"
+      }
+    ]
+  },
+  {
+    "name": "Ariselu",
+    "category": "sweet",
+    "price": 170,
+    "image": "images/ariselu.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 170,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 319,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 589,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Bellam Gavvalu",
+    "category": "sweet",
+    "price": 170,
+    "image": "images/bellam-gavvalu.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 170,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 319,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 589,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Palli Undalu",
+    "category": "sweet",
+    "price": 130,
+    "image": "images/palli-undalu.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 130,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 260,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 580,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Dry Fruit Laddu",
+    "category": "sweet",
+    "price": 370,
+    "image": "images/dry-fruit-laddu.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 370,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 699,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 1299,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Mamidi Tandra (Mango Jelly)",
+    "category": "sweet",
+    "price": 140,
+    "image": "images/mamidi-tandra-mango-jelly.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 140,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 280,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 570,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Sunni Undalu",
+    "category": "sweet",
+    "price": 170,
+    "image": "images/sunni-undalu.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 170,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 599,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Ravva Laddu",
+    "category": "sweet",
+    "price": 189,
+    "image": "images/ravva-laddu.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 189,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 329,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 600,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Nuvvula Undalu",
+    "category": "sweet",
+    "price": 199,
+    "image": "images/nuvvula-undalu.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 199,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 399,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 799,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Janthikalu",
+    "category": "snack",
+    "price": 179,
+    "image": "images/janthikalu.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 179,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 360,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 700,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Chekkalu",
+    "category": "snack",
+    "price": 149,
+    "image": "images/chekkalu.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 149,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 299,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 549,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Karapusa",
+    "category": "snack",
+    "price": 139,
+    "image": "images/karapusa.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 139,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 279,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 589,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Karam Boondi",
+    "category": "snack",
+    "price": 169,
+    "image": "images/karam-boondi.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 169,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 339,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 649,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Karam Gullu",
+    "category": "snack",
+    "price": 165,
+    "image": "images/karam-gullu.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "250 g",
+        "price": 165,
+        "key": "250-g"
+      },
+      {
+        "label": "500 g",
+        "price": 309,
+        "key": "500-g"
+      },
+      {
+        "label": "1 kg",
+        "price": 589,
+        "key": "1-kg"
+      }
+    ]
+  },
+  {
+    "name": "Gummadi Vadiyalu",
+    "category": "vadi",
+    "price": 220,
+    "image": "images/gummadi-vadiyalu.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "100 g",
+        "price": 220,
+        "key": "100-g"
+      },
+      {
+        "label": "250 g",
+        "price": 500,
+        "key": "250-g"
+      }
+    ]
+  },
+  {
+    "name": "Majjiga Mirapakayalu",
+    "category": "vadi",
+    "price": 220,
+    "image": "images/majjiga-mirapakayalu.jpg",
+    "stock": true,
+    "description": "",
+    "sizes": [
+      {
+        "label": "100 g",
+        "price": 220,
+        "key": "100-g"
+      },
+      {
+        "label": "250 g",
+        "price": 500,
+        "key": "250-g"
+      }
+    ]
+  }
+]

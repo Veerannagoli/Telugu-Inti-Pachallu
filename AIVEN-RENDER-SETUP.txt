@@ -1,0 +1,23 @@
+AIVEN + RENDER QUICK SETUP
+1. Create an Aiven for MySQL service.
+2. Copy its host, port, user, password and database name.
+3. Download the Aiven CA certificate if your service provides one.
+4. Push this project to a private GitHub repository.
+5. Create a Render Web Service from that repository.
+6. Build command: pip install -r requirements.txt
+7. Start command: python init_db.py && gunicorn app:app
+8. Add these Render environment variables:
+   SECRET_KEY = a long random secret
+   ADMIN_USERNAME = admin (or your preferred username)
+   ADMIN_PASSWORD = a strong unique password
+   DB_HOST = Aiven host
+   DB_PORT = Aiven port
+   DB_USER = Aiven user
+   DB_PASSWORD = Aiven password
+   DB_NAME = Aiven database
+   DB_SSL = true
+   DB_SSL_CA = path to CA certificate if supplied and stored as a Render secret file
+9. Deploy. Open /admin to sign in and manage products.
+10. Test /api/health. It should report database connected.
+
+Do not paste database passwords into source code or commit .env to GitHub.

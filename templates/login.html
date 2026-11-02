@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin Login | Maa Inti Pachadlu</title><link rel="stylesheet" href="/static/admin/admin.css"></head>
+<body class="login-page"><main class="login-card"><div class="login-mark">M</div><p class="eyebrow">MAA INTI PACHADLU</p><h1>Welcome back.</h1><p class="muted">Sign in to manage your store.</p>
+{% if error %}<div class="alert">{{ error }}</div>{% endif %}
+<form method="post"><label>Username</label><input name="username" autocomplete="username" required placeholder="Admin username"><label>Password</label><input type="password" name="password" autocomplete="current-password" required placeholder="Your password"><button class="btn primary full">Sign in to dashboard <span>→</span></button></form><a class="back-link" href="/">← Back to storefront</a></main></body></html>

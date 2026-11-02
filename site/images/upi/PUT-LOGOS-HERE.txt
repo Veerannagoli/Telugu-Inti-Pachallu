@@ -1,0 +1,15 @@
+Put the OFFICIAL logo files of the UPI apps in this folder, with exactly these names:
+
+  phonepe.png   (or phonepe.svg)
+  gpay.png      (or gpay.svg)
+  paytm.png     (or paytm.svg)
+
+Tips
+- Use a logo with a transparent or white background, about 100 to 150 px tall (PNG), or an SVG.
+- Use only the official files from each company. Do not edit, recolour or redraw them.
+- Where to get them:
+    Google Pay : developers.google.com/pay, "Brand guidelines" page (SVG download of the Google Pay logo / mark)
+    PhonePe    : developer.phonepe.com/docs/branding (official PhonePe logo download)
+    Paytm      : the brand / developer assets page on paytm.com, or ask Paytm business support
+- Show the three logos at the same height, as the brand guidelines ask.
+- If a file is missing, that button simply shows the app name without a logo.
