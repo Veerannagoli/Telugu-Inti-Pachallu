@@ -84,7 +84,6 @@
             playsinline
             webkit-playsinline
             preload="auto"
-            poster="images/hero.jpg"
             aria-hidden="true">
 
             <source src="videos/hero.mp4" type="video/mp4">
@@ -369,26 +368,65 @@
 <script>
 (function () {
   const video = document.querySelector(".hero-video");
+  const hero = document.querySelector(".hero");
   if (!video) return;
+
+  // Muted inline playback is required for mobile autoplay.
   video.muted = true;
   video.defaultMuted = true;
+  video.autoplay = true;
+  video.loop = true;
   video.playsInline = true;
-  const tryPlay = () => {
+  video.setAttribute("muted", "");
+  video.setAttribute("autoplay", "");
+  video.setAttribute("loop", "");
+  video.setAttribute("playsinline", "");
+  video.setAttribute("webkit-playsinline", "");
+
+  let retryBound = false;
+
+  function tryPlay() {
+    if (!video.paused) return;
     const attempt = video.play();
+
     if (attempt && typeof attempt.catch === "function") {
-      attempt.catch(() => {
-        // Autoplay can be blocked by mobile data-saving or browser settings.
-        // Keep the poster image visible as a graceful fallback.
-        video.classList.add("video-fallback");
+      attempt.catch(function () {
+        // Do not replace or hide the video with a poster/image.
+        // Some mobile browsers require a user gesture before playback.
+        if (!retryBound) {
+          retryBound = true;
+          const startFromGesture = function () {
+            video.play().then(function () {
+              hero && hero.removeEventListener("touchstart", startFromGesture);
+              hero && hero.removeEventListener("click", startFromGesture);
+              document.removeEventListener("touchstart", startFromGesture);
+            }).catch(function () {});
+          };
+          if (hero) {
+            hero.addEventListener("touchstart", startFromGesture, { passive: true, once: true });
+            hero.addEventListener("click", startFromGesture, { once: true });
+          } else {
+            document.addEventListener("touchstart", startFromGesture, { passive: true, once: true });
+          }
+        }
       });
     }
-  };
-  video.addEventListener("canplay", tryPlay, { once: true });
+  }
+
+  video.addEventListener("loadeddata", tryPlay);
+  video.addEventListener("canplay", tryPlay);
   window.addEventListener("pageshow", tryPlay);
-  document.addEventListener("visibilitychange", () => {
-    if (!document.hidden && video.paused) tryPlay();
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden) tryPlay();
   });
-  if (video.readyState >= 2) tryPlay();
+
+  // Start loading and attempt playback after the page is ready.
+  video.load();
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", tryPlay, { once: true });
+  } else {
+    tryPlay();
+  }
 })();
 </script>
 

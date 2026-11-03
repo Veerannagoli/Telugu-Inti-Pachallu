@@ -98,7 +98,7 @@ footer{background:#203a2a;color:#f6f1e7;padding:55px clamp(18px,6vw,85px) 20px}.
 
 /* Full-width homepage hero video; overrides the original split-image layout. */
 .hero{position:relative;isolation:isolate;display:flex;align-items:center;width:100%;min-height:min(760px,calc(100vh - 84px));height:min(760px,calc(100vh - 84px));overflow:hidden;background:#26372b}
-.hero-media{position:absolute;inset:0;z-index:-2;overflow:hidden;background:#26372b url('../images/hero.jpg') center/cover no-repeat}
+.hero-media{position:absolute;inset:0;z-index:-2;overflow:hidden;background:#26372b}
 .hero-video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center}
 .hero-overlay{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(18,29,20,.82) 0%,rgba(18,29,20,.68) 38%,rgba(18,29,20,.30) 72%,rgba(18,29,20,.16) 100%);pointer-events:none}
 .hero-copy{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;width:min(720px,62%);padding:clamp(42px,7vw,100px) clamp(24px,8vw,120px)}
@@ -117,8 +117,8 @@ footer{background:#203a2a;color:#f6f1e7;padding:55px clamp(18px,6vw,85px) 20px}.
 .sold-badge{position:absolute;left:10px;top:10px;background:#25352a;color:#fff;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:3px}
 .product-meta button:disabled{opacity:.5;cursor:not-allowed;background:transparent;color:var(--green)}
 .empty{grid-column:1/-1}
-.hero-media{background:#26372b url('../images/hero.jpg') center/cover no-repeat}
-@media(prefers-reduced-motion:reduce){.hero-video{display:none}html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+.hero-media{background:#26372b}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 
 /* pack picker */
 .pick-overlay{display:none;position:fixed;inset:0;z-index:60;background:#152219aa;align-items:center;justify-content:center;padding:16px}
@@ -151,13 +151,27 @@ footer{background:#203a2a;color:#f6f1e7;padding:55px clamp(18px,6vw,85px) 20px}.
   line-height:1.85;
 }
 /* Mobile hero video: retain the poster as a fallback and ensure video fills its box. */
-.hero-media{background-image:url('../images/hero.jpg');background-position:center;background-size:cover}
+.hero-media{background-image:none;background-color:#26372b;background-position:center;background-size:cover}
 .hero-video{display:block;visibility:visible;opacity:1;object-fit:cover;object-position:center;width:100%;height:100%;min-width:100%;min-height:100%}
-.hero-video.video-fallback{opacity:0}
+.hero-video.video-fallback{opacity:1}
 @media(max-width:760px){
   .hero{position:relative;min-height:620px;height:calc(82svh - 72px);height:calc(82vh - 72px);max-height:760px}
   .hero-media{inset:0;background-position:center;background-size:cover}
   .hero-video{object-fit:cover;object-position:center center}
   .main-nav{max-height:calc(100vh - 72px);overflow-y:auto;gap:16px}
   .main-nav a{font-size:14px;padding:3px 0}
+}
+
+/* VIDEO-ONLY HERO: never show a poster or background image behind the video. */
+.hero-media {
+  background: #26372b !important;
+  background-image: none !important;
+}
+.hero-video {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+.hero-video.video-fallback {
+  opacity: 1 !important;
 }
