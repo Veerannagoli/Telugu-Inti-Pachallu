@@ -48,7 +48,11 @@ def _ssl_options():
     global _ca_tmp
     host = os.environ.get("DB_HOST", "localhost")
     default = "false" if host in ("localhost", "127.0.0.1") else "true"
-    if os.environ.get("DB_SSL", default).lower() != "true":
+    ssl_setting = os.environ.get("DB_SSL")
+    if ssl_setting is None:
+        ssl_mode = os.environ.get("DB_SSL_MODE", "")
+        ssl_setting = "true" if ssl_mode.strip().lower() in ("required", "verify-ca", "verify-full") else default
+    if str(ssl_setting).strip().lower() not in ("1", "true", "yes", "required"):
         return None
     ca = os.environ.get("DB_SSL_CA")
     pem = os.environ.get("DB_SSL_CA_CONTENT")   # paste the certificate text into an env var
@@ -65,7 +69,7 @@ def db():
         port=int(os.environ.get("DB_PORT", "3306")),
         user=os.environ.get("DB_USER", "root"),
         password=os.environ.get("DB_PASSWORD", ""),
-        database=os.environ.get("DB_NAME", "maa_inti_pachadlu"),
+        database=os.environ.get("DB_NAME", "defaultdb"),
         cursorclass=DictCursor, charset="utf8mb4", autocommit=True,
         connect_timeout=10, ssl=_ssl_options(),
     )
@@ -621,6 +625,20 @@ def db_error(e):
         return jsonify({"error": "Database temporarily unavailable. Please try again."}), 503
     return "Service temporarily unavailable. Please try again in a moment.", 503
 
-if __name__ == "__main__":
+# ---------------------------------------------------------------- startup
+# Run during module import as well as direct execution. Render's Gunicorn
+# command imports this module (gunicorn app:app), so putting init_db() only
+# inside the __main__ block would skip database/admin initialization.
+try:
     init_db()
-    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5000)), debug=False)
+    app.logger.info("Database initialization completed successfully.")
+except Exception:
+    app.logger.exception("Database initialization failed; application startup aborted.")
+    raise
+
+if __name__ == "__main__":
+    app.run(
+        host="0.0.0.0",
+        port=int(os.environ.get("PORT", 5000)),
+        debug=False
+    )
