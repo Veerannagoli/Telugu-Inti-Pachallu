@@ -1,0 +1,24 @@
+TELUGU INTI PACHALLU - SEO AND MOBILE VIDEO UPDATE
+
+Changes:
+- Added sitemap.xml and robots.txt.
+- Added canonical URLs and improved homepage/category metadata.
+- Added Organization structured data on the homepage and BreadcrumbList data on category pages.
+- Added category-specific crawlable introductory copy.
+- Updated navigation order on all pages: Home, Our story, Veg Pickles, Non-Veg, Podis, Sweets, Snacks, Vadiyalu, Contact.
+- Improved mobile navigation accessibility and scrolling.
+- Improved hero video autoplay handling on mobile and added a generated hero image as the video poster/fallback.
+
+Deploy:
+1. Replace the project with this updated ZIP in your Git repository.
+2. Commit and push to GitHub.
+3. Render should deploy the latest commit.
+4. Test:
+   https://telugu-inti-pachallu.onrender.com/robots.txt
+   https://telugu-inti-pachallu.onrender.com/sitemap.xml
+   https://telugu-inti-pachallu.onrender.com/videos/hero.mp4
+5. Submit sitemap.xml in Google Search Console.
+
+Note:
+- Mobile browsers may block autoplay due to user settings, data saver, battery saver or browser policy. In that case the hero poster image is displayed instead.
+- Search indexing and ranking are controlled by Google and are not guaranteed by sitemap submission.

@@ -140,3 +140,24 @@ footer{background:#203a2a;color:#f6f1e7;padding:55px clamp(18px,6vw,85px) 20px}.
 .qty-sm{margin-top:8px}.qty-sm button{width:28px;height:28px;font-size:16px}
 .cart-line small{margin-bottom:0}
 @media(max-width:760px){.whatsapp-float{right:16px;bottom:16px}.cart-panel{padding:18px}}
+
+
+/* SEO category descriptions remain readable and visually integrated. */
+.seo-category-copy{
+  max-width:780px;
+  margin:16px 0 0;
+  color:#687064;
+  font-size:14px;
+  line-height:1.85;
+}
+/* Mobile hero video: retain the poster as a fallback and ensure video fills its box. */
+.hero-media{background-image:url('../images/hero.jpg');background-position:center;background-size:cover}
+.hero-video{display:block;visibility:visible;opacity:1;object-fit:cover;object-position:center;width:100%;height:100%;min-width:100%;min-height:100%}
+.hero-video.video-fallback{opacity:0}
+@media(max-width:760px){
+  .hero{position:relative;min-height:620px;height:calc(82svh - 72px);height:calc(82vh - 72px);max-height:760px}
+  .hero-media{inset:0;background-position:center;background-size:cover}
+  .hero-video{object-fit:cover;object-position:center center}
+  .main-nav{max-height:calc(100vh - 72px);overflow-y:auto;gap:16px}
+  .main-nav a{font-size:14px;padding:3px 0}
+}

@@ -274,6 +274,14 @@ def body():
     return request.get_json(silent=True) or {}
 
 # ---------------------------------------------------------------- storefront
+@app.get("/robots.txt")
+def robots_txt():
+    return Response(
+        "User-agent: *\\nAllow: /\\n\\nSitemap: https://telugu-inti-pachallu.onrender.com/sitemap.xml\\n",
+        mimetype="text/plain"
+    )
+
+
 @app.route("/")
 def home():
     return send_from_directory(SITE_DIR, "index.html", max_age=0)

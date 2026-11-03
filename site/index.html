@@ -7,11 +7,25 @@
 
     <title>Telugu Inti Pachallu | The Taste of Home</title>
 
-    <meta name="description" content="Traditional Telugu flavours, homemade pickles, freshly ground podis, festive sweets and crunchy snacks. Pan-India delivery.">
+    <meta name="description" content="Shop traditional Andhra and Telugu homemade pickles online: veg pachallu, chicken and prawns pickles, podis, Telugu sweets, snacks and vadiyalu. Order from Telugu Inti Pachallu.">
 
-    <link rel="icon" href="images/logo.png"><link rel="apple-touch-icon" href="images/logo.png">
-    <meta property="og:type" content="website"><meta property="og:title" content="Telugu Inti Pachallu | The Taste of Home"><meta property="og:description" content="Homemade Telugu pickles, podis, sweets and snacks. Order on WhatsApp."><meta property="og:image" content="images/hero.jpg">
+    <link rel="preload" as="image" href="images/hero.jpg"><link rel="icon" href="images/logo.png"><link rel="apple-touch-icon" href="images/logo.png">
+    <meta property="og:type" content="website"><meta property="og:title" content="Telugu Inti Pachallu | The Taste of Home"><meta property="og:description" content="Traditional Andhra homemade pachallu, veg and non-veg pickles, podulu, sweets, snacks and vadiyalu. Order online from Telugu Inti Pachallu."><meta property="og:image" content="https://telugu-inti-pachallu.onrender.com/images/hero.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"><meta name="theme-color" content="#294b35"><link rel="stylesheet" href="css/style.css">
+    <link rel="canonical" href="https://telugu-inti-pachallu.onrender.com/">
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"Telugu Inti Pachallu",
+  "url":"https://telugu-inti-pachallu.onrender.com/",
+  "logo":"https://telugu-inti-pachallu.onrender.com/images/logo.png",
+  "description":"Traditional Andhra and Telugu homemade pickles, podis, sweets, snacks and vadiyalu.",
+  "sameAs":[]
+}
+</script>
+
 </head>
 
 <body>
@@ -33,22 +47,20 @@
         </span>
     </a>
 
-    <button
-        class="menu-toggle"
-        aria-label="Open menu"
-        onclick="document.querySelector('.main-nav').classList.toggle('open')">
-        ☰
-    </button>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="primary-navigation" aria-expanded="false"
+ onclick="const n=document.getElementById('primary-navigation');const open=n.classList.toggle('open');this.setAttribute('aria-expanded',String(open));this.setAttribute('aria-label',open?'Close menu':'Open menu');this.textContent=open?'×':'☰'">☰</button>
 
-    <nav class="main-nav">
-        <a href="index.html">Home</a>
-        <a href="veg-pickles.html">Veg Pickles</a>
-        <a href="non-veg-pickles.html">Non-Veg</a>
-        <a href="podis.html">Podis</a>
-        <a href="sweets.html">Sweets</a>
-        <a href="snacks.html">Snacks</a>
-        <a href="vadiyalu.html">Vadiyalu</a>
-    </nav>
+    <nav class="main-nav" id="primary-navigation">
+<a href="index.html">Home</a>
+<a href="about.html">Our story</a>
+<a href="veg-pickles.html">Veg Pickles</a>
+<a href="non-veg-pickles.html">Non-Veg</a>
+<a href="podis.html">Podis</a>
+<a href="sweets.html">Sweets</a>
+<a href="snacks.html">Snacks</a>
+<a href="vadiyalu.html">Vadiyalu</a>
+<a href="contact.html">Contact</a>
+</nav>
 
     <button class="cart-trigger" onclick="openCart()">
         Your basket
@@ -70,7 +82,8 @@
             muted
             loop
             playsinline
-            preload="metadata"
+            webkit-playsinline
+            preload="auto"
             poster="images/hero.jpg"
             aria-hidden="true">
 
@@ -352,6 +365,33 @@
 
 
 <!-- JAVASCRIPT FILES -->
+
+<script>
+(function () {
+  const video = document.querySelector(".hero-video");
+  if (!video) return;
+  video.muted = true;
+  video.defaultMuted = true;
+  video.playsInline = true;
+  const tryPlay = () => {
+    const attempt = video.play();
+    if (attempt && typeof attempt.catch === "function") {
+      attempt.catch(() => {
+        // Autoplay can be blocked by mobile data-saving or browser settings.
+        // Keep the poster image visible as a graceful fallback.
+        video.classList.add("video-fallback");
+      });
+    }
+  };
+  video.addEventListener("canplay", tryPlay, { once: true });
+  window.addEventListener("pageshow", tryPlay);
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden && video.paused) tryPlay();
+  });
+  if (video.readyState >= 2) tryPlay();
+})();
+</script>
+
 <script src="js/data.js"></script>
 <script src="js/store.js"></script>
 
