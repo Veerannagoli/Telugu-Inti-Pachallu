@@ -1,4 +1,4 @@
-# Maa Inti Pachadlu — Storefront + Admin + MySQL
+# Telugu Inti Pachallu — Storefront + Admin + MySQL
 
 ## Included
 - Existing HTML/CSS/vanilla-JavaScript storefront and category pages.
@@ -38,13 +38,20 @@ If Aiven provides a CA certificate, make it available to the backend and set `DB
 - Connect the Render backend to Aiven using the Aiven connection details.
 
 ## Important deployment notes
-- `uploads/` is local disk storage. Render's normal filesystem is ephemeral, so uploaded product and poster images can disappear on redeploy/restart. For production, connect Cloudinary or another persistent object-storage service (the poster feature uses the same upload endpoint as product images).
+- Uploaded product and poster images are stored inside MySQL (`uploads` table), so they survive Render redeploys. Files saved in `uploads/` by older versions are still served.
 - Product records, categories, prices, pack-size JSON and popup poster records are stored in MySQL. The `popup_posters` table is created automatically by `init_db.py`; it is also included in `schema.sql`.
 - WhatsApp checkout opens a prefilled message; the customer still presses Send. Because orders are sent directly to WhatsApp, this version does not automatically store confirmed orders in the admin panel.
 - There is no Razorpay integration and no payment collection in this version.
-- The initial admin username defaults to `admin`. If `ADMIN_PASSWORD` is not set on first database initialization, a temporary password `ChangeMe@123` is created. Change this immediately; preferably set `ADMIN_PASSWORD` before running `init_db.py`.
+- The initial admin username defaults to `admin`. If `ADMIN_PASSWORD` is not set on first start, a random one-time password is printed in the server log. Change it any time under Admin > Settings.
 - The first database initialization seeds the 54 products from `seed_products.json` only if the products table is empty. Later edits are managed in the admin panel.
 
 ## Full-width homepage hero video
 
-The homepage hero now uses a full-width background video with the existing headline, description, and collection button layered on the left. Place the generated MP4 at `site/videos/andhra-pickles.mp4`. Recommended: H.264 MP4, 1920x1080, 16:9, around 7 seconds. It autoplays muted, plays inline on mobile, and loops continuously. Until the MP4 is added, `site/images/hero.jpg` is the fallback background.
+The homepage hero now uses a full-width background video with the existing headline, description, and collection button layered on the left. The MP4 is `site/videos/hero.mp4`. Recommended: H.264 MP4, 1920x1080, 16:9, around 7 seconds. It autoplays muted, plays inline on mobile, and loops continuously. Until the MP4 is added, `site/images/hero.jpg` is the fallback poster.
+
+
+## What's new in v2
+- Fonts: DM Sans + Playfair Display with Noto Sans/Serif Telugu fallbacks (Telugu text renders correctly), loaded with preconnect instead of a blocking CSS import.
+- Storefront: pack-size/quantity picker (replaces browser prompt boxes), basket quantity controls, sold-out badges, live price sync of saved baskets, admin-controlled homepage best-loved products, keyboard (Esc) support, XSS-safe rendering, broken hero/about image fixed.
+- Admin: pack-size row editor (no raw JSON), image preview, one-click Available / Homepage switches, poster rename, Settings > change password, live database status, CSRF protection, login rate limiting, secure cookies.
+- Backend: input validation, real image-type checking, images stored in MySQL, auto starting price from cheapest pack, friendly 404 page, generic error output on /api/health.
