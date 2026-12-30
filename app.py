@@ -276,11 +276,12 @@ def body():
 # ---------------------------------------------------------------- storefront
 @app.get("/robots.txt")
 def robots_txt():
-    return Response(
-        "User-agent: *\\nAllow: /\\n\\nSitemap: https://telugu-inti-pachallu.onrender.com/sitemap.xml\\n",
-        mimetype="text/plain"
-    )
+    content = """User-agent: *
+Allow: /
 
+Sitemap: https://telugu-inti-pachallu.onrender.com/sitemap.xml
+"""
+    return Response(content, mimetype="text/plain")
 
 @app.route("/")
 def home():
